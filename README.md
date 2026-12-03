@@ -1,5 +1,23 @@
 # Dreamy Economy Contracts
 
+<!-- DREAMY-QUICKSTART:START -->
+## Dùng nhanh
+
+Bản đồ API đọc từ source; xem signature tại file được dẫn trước khi gọi. Các thao tác dưới đây không thay thế hướng dẫn tích hợp hoặc bằng chứng runtime.
+
+- [`DatasaveResourceWallet.GetBalance`](Runtime/DatasaveResourceWallet.cs)
+- [`DatasaveResourceWallet.TryGrant`](Runtime/DatasaveResourceWallet.cs)
+- [`DatasaveResourceWallet.TryExchange`](Runtime/DatasaveResourceWallet.cs)
+- [`DatasaveResourceWallet.Validate`](Runtime/DatasaveResourceWallet.cs)
+- [`DatasaveResourceWallet.Deliver`](Runtime/DatasaveResourceWallet.cs)
+
+**Asmdef:** `Dreamy.Economy.UI.Editor`, `Dreamy.Economy.UI.Integration`, `Dreamy.Economy.Recovery.Unity`, `Dreamy.Economy.Runtime`, `Dreamy.Economy.UI.Runtime`.
+
+**Dependency:** `com.dreamy.core` ≥ 1.1.2, `com.dreamy.ui` ≥ 1.0.5, `com.dreamy.datasave` ≥ 0.2.0, `com.cysharp.unitask` ≥ 2.5.10, `com.unity.ugui` ≥ 2.0.0, `com.dreamy.feature` ≥ 0.2.0.
+
+Cài dependency trước khi import sample. Khởi tạo tại composition root, truyền dependency xuống consumer; owner giải phóng subscription/tác vụ/handle khi kết thúc. Đọc README đầy đủ để chọn integration/sample đúng owner.
+<!-- DREAMY-QUICKSTART:END -->
+
 ## Phiên bản 0.8.1
 
 Hide the optional Reward Presentation sample rebuild menu; use the supplied scene/prefabs. Runtime reward and wallet contracts are unchanged.
